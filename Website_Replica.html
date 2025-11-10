@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comforty | Furniture Collection</title>
+
+    <!-- Font Awesome & Google Fonts -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./Website_Replica.css" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #f6f7f8;
+        color: #1e1e2a;
+        font-family: "Inter", sans-serif;
+      }
+
+      /* ================= NAVBAR ================= */
+      nav .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 300px;
+        background-color: #272343;
+        color: rgb(171, 169, 169);
+        font-size: 13px;
+      }
+
+      nav .top .shipping {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      nav .top .link ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        align-items: center;
+      }
+
+      nav .middle {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #f0f2f3;
+        padding: 20px 300px;
+      }
+
+      .middle .logo {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .middle .logo .logo_text {
+        font-size: 26px;
+        font-weight: 600;
+      }
+
+      .middle .search_bar {
+        display: flex;
+        align-items: center;
+        background-color: #fff;
+        border-radius: 6px;
+        padding: 10px 15px;
+        gap: 10px;
+        width: 400px;
+        justify-content: space-between;
+      }
+
+      .middle .search_bar .search_here {
+        color: #9a9caa;
+        font-size: 16px;
+        flex: 1;
+      }
+
+      .End_List ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .End_List li {
+        display: flex;
+        align-items: center;
+        background-color: #fff;
+        padding: 10px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        gap: 8px;
+      }
+
+      .End_List .cart span {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background-color: green;
+        color: white;
+        font-size: 12px;
+        font-weight: bold;
+      }
+
+      .contact {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 300px;
+        color: #636270;
+        background-color: #fff;
+      }
+
+      .category {
+        display: flex;
+        list-style: none;
+        align-items: center;
+        gap: 30px;
+      }
+
+      .all {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: 40px;
+        width: 170px;
+        border: 1px solid gray;
+        justify-content: center;
+        border-radius: 10px;
+      }
+
+      .all img {
+        height: 20px;
+      }
+
+      /* ================= HERO SECTION ================= */
+      .hero-section {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 80px 100px;
+        background-color: #f7f9fa;
+        border-radius: 40px;
+        position: relative;
+        overflow: hidden;
+        margin: 50px auto;
+        width: 85%;
+      }
+
+      .hero-text {
+        max-width: 45%;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .hero-text small {
+        color: #8b8b8b;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      .hero-text h1 {
+        font-size: 45px;
+        font-weight: 700;
+        margin: 15px 0;
+        line-height: 1.3;
+      }
+
+      .hero-text button {
+        background-color: #03b8a2;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        margin-top: 10px;
+        transition: 0.3s;
+      }
+
+      .hero-text button:hover {
+        background-color: #029585;
+      }
+
+      .hero-image {
+        position: relative;
+        flex: 1;
+        text-align: center;
+      }
+
+      .hero-image img {
+        width: 350px;
+        height: auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero-image::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 500px;
+        height: 500px;
+        background-color: #e9ecef;
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      .discount-badge {
+        position: absolute;
+        top: 5px;
+        right: 110px;
+        background-color: white;
+        color: black;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 20px 15px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        z-index: 3;
+      }
+
+      .discount-badge span {
+        font-size: 22px;
+        font-weight: bold;
+      }
+
+      .arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: white;
+        border: 1px solid #ddd;
+        border-radius: 50%;
+        width: 35px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .arrow:hover {
+        background-color: #03b8a2;
+        color: white;
+      }
+
+      .arrow.left {
+        left: 40px;
+      }
+
+      .arrow.right {
+        right: 40px;
+      }
+
+      .info-boxes {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.05);
+        border-radius: 15px;
+        padding: 25px 50px;
+        max-width: 900px;
+        margin: 40px auto;
+        gap: 60px;
+      }
+
+      .info-item {
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+      }
+
+      .info-item h4 {
+        font-size: 16px;
+        margin-bottom: 5px;
+      }
+
+      .info-item p {
+        font-size: 13px;
+        color: #7c7c7c;
+      }
+
+      .dots {
+        text-align: center;
+        margin-top: 15px;
+      }
+
+      .dot {
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        margin: 0 4px;
+        background-color: #ccc;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      .dot.active {
+        background-color: #03b8a2;
+      }
+
+      @media (max-width: 900px) {
+        nav .top,
+        nav .middle,
+        .contact {
+          padding: 10px 30px;
+        }
+
+        .hero-section {
+          flex-direction: column;
+          text-align: center;
+          padding: 60px 30px;
+          width: 95%;
+        }
+
+        .hero-text {
+          max-width: 100%;
+          margin-bottom: 40px;
+        }
+
+        .discount-badge {
+          top: 50px;
+          right: 50px;
+        }
+
+        .info-boxes {
+          flex-direction: column;
+          gap: 20px;
+          padding: 30px;
+        }
+      }
+    </style>
+  </head>
+
+  <body style="background-color: white">
+    <!-- ================= NAVBAR ================= -->
+    <nav>
+      <div class="top">
+        <div class="shipping">
+          <i class="fa-solid fa-check"></i> Free shipping on all orders over $50
+        </div>
+        <div class="link">
+          <ul>
+            <li>Eng <i class="fa-solid fa-angle-down"></i></li>
+            <li>Faqs</li>
+            <li>
+              <ul style="gap: 2px; display: flex; align-items: center">
+                <li><img src="./alert-circle 1.svg" alt="" /></li>
+                <li>Need Help</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="middle">
+        <div class="logo">
+          <div class="logo_icon"><img src="../Logo Icon.png" alt="" /></div>
+          <div class="logo_text">Comforty</div>
+        </div>
+
+        <div class="search_bar">
+          <div class="search_here">Search here...</div>
+          <div><i class="fa-solid fa-magnifying-glass"></i></div>
+        </div>
+
+        <div class="End_List">
+          <ul>
+            <li class="cart">
+              <i class="fa-solid fa-cart-shopping"></i> Cart
+              <span>2</span>
+            </li>
+            <li><i class="fa-regular fa-heart"></i></li>
+            <li><i class="fa-regular fa-user"></i></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="contact">
+      <ul class="category">
+        <div class="all">
+          <img src="./hamberger.svg" alt="" />
+          <li>All Categories</li>
+        </div>
+        <li>Home</li>
+        <li>About</li>
+        <li>Shop</li>
+        <li>Blog</li>
+        <li>Product</li>
+        <li>Pages</li>
+      </ul>
+      <p>Contact: <span style="color: black">(808) 555-0111</span></p>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section">
+      <div class="arrow left">←</div>
+
+      <div class="hero-text">
+        <small>WELCOME TO CHAIRY</small>
+        <h1>Best Furniture Collection For Your Interior.</h1>
+        <button>Shop Now →</button>
+      </div>
+
+      <div class="hero-image">
+        <div class="discount-badge">
+          <span style="color:#ff4b4b ;">54%</span>
+          Discount
+        </div>
+        <img src="../Product Image.svg" alt="Chair" />
+      </div>
+
+      <div class="arrow right">→</div>
+    </section>
+
+    <div class="dots">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+
+    <div class="info-boxes">
+      <div class="info-item">
+        <h4>💸 Discount</h4>
+        <p>Every week new sales</p>
+      </div>
+      <div class="info-item">
+        <h4>🚚 Free Delivery</h4>
+        <p>100% Free for all orders</p>
+      </div>
+      <div class="info-item">
+        <h4>🕓 Great Support 24/7</h4>
+        <p>We care your experiences</p>
+      </div>
+      <div class="info-item">
+        <h4>🔒 Secure Payment</h4>
+        <p>100% Secure Payment Method</p>
+      </div>
+    </div>
+
+    <!-- Section 2 -->
+
+    <div class="sec2">
+      <div class="logo_box">
+        <ul class="box1">
+          <li><img src="../Logo (6).svg" alt="" /></li>
+          <li><img src="../Logo.svg" alt="" /></li>
+          <li><img src="../Logo (1).svg" alt="" /></li>
+          <li><img src="../Logo (2).svg" alt="" /></li>
+          <li><img src="../Logo (3).svg" alt="" /></li>
+          <li><img src="../Logo (4).svg" alt="" /></li>
+          <li><img src="../Logo (5).svg" alt="" /></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Section 3 -->
+
+    <div class="sec3">
+      <div style="padding-left: 110px"><h1>Featured Porducts</h1></div>
+      <div style="padding-right: 110px"><img src="../Arrow.svg" alt="" /></div>
+    </div>
+
+    <!-- Section 4 -->
+
+    <div class="sec4">
+      <div class="product_box">
+        <img src="../Image (4).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (5).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (6).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (7).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Section 5 -->
+
+    <div class="sec5">
+      <div class="sec3" style="padding-top: 100px">
+        <div style="padding-left: 110px"><h1>Top Categories</h1></div>
+        <div style="padding-right: 110px">
+          <img src="../Arrow.svg" alt="" />
+        </div>
+      </div>
+      <br /><br /><br /><br /><br />
+
+      <div class="Top_Categories">
+        <div><img src="../Category.svg" alt="" /></div>
+        <div><img src="../Category (1).svg" alt="" /></div>
+        <div><img src="../Category (2).svg" alt="" /></div>
+      </div>
+    </div>
+
+    <!-- Section 6 -->
+
+    <div class="sec6">
+      <div class="brand_box">
+        <div class="title">
+          <div class="heading">
+            <h1>Our Products</h1>
+          </div>
+
+          <br />
+
+          <div class="list">
+            <ul>
+              <li>All</li>
+              <li>Newest</li>
+              <li>Trending</li>
+              <li>Best Selling</li>
+              <li>Featured</li>
+            </ul>
+          </div>
+
+          <br /><br /><br /><br />
+
+          <div class="sec4">
+            <div class="product_box">
+              <img src="../Image (4).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (5).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (6).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (7).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+          </div>
+
+          <br /><br /><br /><br />
+
+          <div class="sec4">
+            <div class="product_box">
+              <img src="../Image (4).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (5).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (6).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+            <div class="product_box">
+              <img src="../Image (7).svg" alt="" />
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 400;
+                  padding-top: 12px;
+                  font-size: 18px;
+                  line-height: 130%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                Library Stool Chair
+              </p>
+              <p
+                style="
+                  font-family: Inter;
+                  font-weight: 600;
+                  font-size: 22px;
+                  line-height: 110.00000000000001%;
+                  letter-spacing: 0%;
+                  text-transform: capitalize;
+                "
+              >
+                $20
+                <span
+                  ><img
+                    src="../Add Cart.svg"
+                    style="padding-left: 215px"
+                    alt=""
+                /></span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 7 -->
+
+
+<div class="sec7" style="height: 100px; justify-content: space-between;">
+
+
+      <div style="padding-left: 120px; color: white; "><h1>What Clients Says About Us</h1></div>
+      <div style="padding-right: 120px"><img src="../Arrow.svg" alt="" /></div>
+
+</div>
+
+
+
+    <div class="sec7">
+
+
+
+
+
+
+      <div class="white_box">
+        <p>
+          "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore
+          repellendus ipsam ducimus similique, quaerat, esse eius corrupti
+          architecto, consectetur veritatis culpa id qui iusto dolorem eveniet
+          tenetur. Vel, fugit est.
+        </p>
+
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 140%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+            color: #1e1e2a;
+            display: flex;
+            align-items: center;
+            padding-top: 60px;
+            gap: 12px;
+          "
+        >
+                <br><br>
+
+                <img src="../Image (9).svg" alt="">
+
+          Kristan Edward
+          <br>
+        </p>
+
+
+      </div>
+
+      <div class="white_box">
+        <p>
+          "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore
+          repellendus ipsam ducimus similique, quaerat, esse eius corrupti
+          architecto, consectetur veritatis culpa id qui iusto dolorem eveniet
+          tenetur. Vel, fugit est.
+        </p>
+
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 140%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+            color: #1e1e2a;
+            display: flex;
+            align-items: center;
+            padding-top: 60px;
+            gap: 12px;
+          "
+        >
+                <br><br>
+
+                <img src="../Image (8).svg" alt="">
+
+          Howard Richard
+        </p>
+
+
+
+
+      </div>
+    </div>
+
+    <br /><br />
+
+    <div class="sec3">
+      <div style="padding-left: 110px"><h1>Featured Porducts</h1></div>
+      <div style="padding-right: 110px"><img src="../Arrow.svg" alt="" /></div>
+    </div>
+
+    <br /><br />
+
+    <div class="sec4">
+      <div class="product_box">
+        <img src="../Image (4).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (5).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (6).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+      <div class="product_box">
+        <img src="../Image (7).svg" alt="" />
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 400;
+            padding-top: 12px;
+            font-size: 18px;
+            line-height: 130%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          Library Stool Chair
+        </p>
+        <p
+          style="
+            font-family: Inter;
+            font-weight: 600;
+            font-size: 22px;
+            line-height: 110.00000000000001%;
+            letter-spacing: 0%;
+            text-transform: capitalize;
+          "
+        >
+          $20
+          <span
+            ><img src="../Add Cart.svg" style="padding-left: 215px" alt=""
+          /></span>
+        </p>
+      </div>
+    </div>
+
+    <br /><br /><br /><br /><br />
+
+    <!-- ================= FOOTER ================= -->
+    <hr />
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <img src="../Logo Icon.png" alt="">
+            <h3>Comforty</h3>
+          </div>
+          <p>
+            Vivamus tristique odio sit amet velit semper, eu posuere turpis
+            interdum. Cras egestas purus.
+          </p>
+          <div class="footer-social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Category</h4>
+          <ul>
+            <li><a href="#">Sofa</a></li>
+            <li><a href="#">Armchair</a></li>
+            <li><a href="#">Wing Chair</a></li>
+            <li><a href="#">Desk Chair</a></li>
+            <li><a href="#">Wooden Chair</a></li>
+            <li><a href="#">Park Bench</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="./Website_Replica_SignUp_Page.html">Sign Up</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section newsletter">
+          <h4>Newsletter</h4>
+          <div>
+            <input type="email" placeholder="Your email" />
+            <button>Subscribe</button>
+          </div>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+            tincidunt erat enim.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2021 – Blogy – Designed & Develop by <a href="#">Rashid</a></p>
+        <div class="payment-icons">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
+            alt="PayPal"
+          />
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png"
+            alt="Mastercard"
+          />
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg"
+            alt="Visa"
+          />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

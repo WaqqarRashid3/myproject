@@ -1,0 +1,348 @@
+.sec2{
+
+    width: 100%;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        background-color: white;
+}
+
+.sec2 .logo_box{
+
+       width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+        background-color: white;
+        
+
+
+}
+
+.sec2 .logo_box .box1{
+
+    width: 80%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+        background-color: white;
+
+
+}
+
+
+
+.sec3{
+
+    width: 100%;
+    height: 90px;
+    display: flex;
+        background-color: white;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+
+}
+
+
+
+.sec4{
+
+    width: 100%;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 15px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+
+.sec4 .product_box{
+   width: 312px;
+height: 377px;
+opacity: 1;
+top: 84px;
+left: 300px;
+
+margin: 0;
+padding: 0;
+
+}
+
+.sec5{
+    width: 100%;
+    height: 600px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+
+.Top_Categories{
+
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+   
+
+}
+
+
+.sec6{
+
+    width: 100%;
+    height: 1300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0px;
+    padding-top: 0px;
+   
+}
+
+.sec6 .brand_box{
+
+    width: 90%;
+    height: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: antiquewhite; */
+
+
+}
+
+.sec6 .brand_box .heading{
+
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Inter;
+font-weight: 600;
+font-size: 22px;
+line-height: 110.00000000000001%;
+letter-spacing: 0%;
+text-transform: capitalize;
+padding-bottom: 12px;
+
+
+
+}
+
+
+
+.sec6 .brand_box .list ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    font-family: DM Sans;
+font-weight: 500;
+font-size: 16px;
+line-height: 110.00000000000001%;
+letter-spacing: 5%;
+text-align: center;
+text-transform: uppercase;
+
+}
+
+.sec7{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        background-color: lightgray;
+    gap: 50px;
+}
+
+.sec7 .white_box{
+
+    width: 40%;
+    height: 250px;
+    background-color: white;
+   
+    padding: 15px;
+    font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+color: gray;
+border-radius: 10px;
+
+    border: 2px solid lightgray;
+   
+}
+
+
+ 
+
+    footer {
+      background-color: #fff;
+      padding: 40px 60px;
+      color: #333;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 30px;
+    }
+
+    .footer-section {
+      flex: 1;
+      min-width: 200px;
+      margin-right: 20px;
+    }
+
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .footer-logo i {
+      background-color: #0ab5a5;
+      color: white;
+      font-size: 22px;
+      padding: 8px;
+      border-radius: 5px;
+    }
+
+    .footer-logo h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .footer-section p {
+      font-size: 13px;
+      color: #777;
+      line-height: 1.6;
+    }
+
+    .footer-social {
+      margin-top: 15px;
+    }
+
+    .footer-social i {
+      margin-right: 10px;
+      font-size: 15px;
+      color: #555;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .footer-social i:hover {
+      color: #0ab5a5;
+    }
+
+    .footer-section h4 {
+      font-size: 13px;
+      color: #999;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .footer-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-section ul li {
+      margin-bottom: 6px;
+    }
+
+    .footer-section ul li a {
+      color: #333;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .footer-section ul li a:hover {
+      color: #0ab5a5;
+    }
+
+    .newsletter input {
+      width: 180px;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+
+    .newsletter button {
+      background-color: #0ab5a5;
+      border: none;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 4px;
+      margin-left: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .newsletter button:hover {
+      background-color: #089687;
+    }
+
+    .newsletter p {
+      font-size: 12px;
+      color: #777;
+      margin-top: 10px;
+      line-height: 1.5;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 15px;
+      font-size: 12px;
+      color: #777;
+    }
+
+    .footer-bottom a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .payment-icons img {
+      height: 18px;
+      margin-left: 10px;
+      opacity: 0.7;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        flex-direction: column;
+        gap: 30px;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+    }
+  
+
+

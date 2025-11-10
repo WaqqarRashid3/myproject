@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comforty - Sign In</title>
+  <link rel="stylesheet" href="./Website_Replica.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f6f7f8;
+      color: #1e1e2a;
+      font-family: "Inter", sans-serif;
+    }
+
+    /* ================= NAVBAR ================= */
+    nav .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 300px;
+      background-color: #272343;
+      color: rgb(171, 169, 169);
+      font-size: 13px;
+    }
+
+    nav .top .shipping {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav .top .link ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+
+    nav .middle {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f0f2f3;
+      padding: 20px 300px;
+    }
+
+    .middle .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .middle .logo .logo_text {
+      font-size: 26px;
+      font-weight: 600;
+    }
+
+    .middle .search_bar {
+      display: flex;
+      align-items: center;
+      background-color: #fff;
+      border-radius: 6px;
+      padding: 10px 15px;
+      gap: 10px;
+      width: 400px;
+      justify-content: space-between;
+    }
+
+    .middle .search_bar .search_here {
+      color: #9a9caa;
+      font-size: 16px;
+      flex: 1;
+    }
+
+    .End_List ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .End_List li {
+      display: flex;
+      align-items: center;
+      background-color: #fff;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      gap: 8px;
+    }
+
+    .End_List .cart span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background-color: green;
+      color: white;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .contact {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 300px;
+      color: #636270;
+      background-color: #fff;
+    }
+
+    .category {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .all {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      height: 40px;
+      width: 170px;
+      border: 1px solid gray;
+      justify-content: center;
+      border-radius: 10px;
+    }
+
+    .all img {
+      height: 20px;
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero-section {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 100px;
+      background-color: #f7f9fa;
+      border-radius: 40px;
+      position: relative;
+      overflow: hidden;
+      margin: 50px auto;
+      width: 85%;
+    }
+
+    .hero-text {
+      max-width: 45%;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .hero-text small {
+      color: #8b8b8b;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+      font-size: 45px;
+      font-weight: 700;
+      margin: 15px 0;
+      line-height: 1.3;
+    }
+
+    .hero-text button {
+      background-color: #03b8a2;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover {
+      background-color: #029585;
+    }
+
+    .hero-image {
+      position: relative;
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 350px;
+      height: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-image::before {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 500px;
+      height: 500px;
+      background-color: #e9ecef;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .discount-badge {
+      position: absolute;
+      top: 80px;
+      right: 170px;
+      background-color: #ff4b4b;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      padding: 20px 15px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 3;
+    }
+
+    .discount-badge span {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .arrow:hover {
+      background-color: #03b8a2;
+      color: white;
+    }
+
+    .arrow.left {
+      left: 40px;
+    }
+
+    .arrow.right {
+      right: 40px;
+    }
+
+    .info-boxes {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: white;
+      box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.05);
+      border-radius: 15px;
+      padding: 25px 50px;
+      max-width: 900px;
+      margin: 40px auto;
+      gap: 60px;
+    }
+
+    .info-item {
+      text-align: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .info-item h4 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .info-item p {
+      font-size: 13px;
+      color: #7c7c7c;
+    }
+
+    .dots {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      margin: 0 4px;
+      background-color: #ccc;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .dot.active {
+      background-color: #03b8a2;
+    }
+
+    /* ========== SIGN IN SECTION STYLES (Merged) ========== */
+
+    .signin-hero {
+      background-color: #f4f6f7;
+      padding: 40px 300px;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .signin-breadcrumb {
+      font-size: 13px;
+      color: #777;
+    }
+
+    .signin-breadcrumb a {
+      color: #777;
+      text-decoration: none;
+    }
+
+    .signin-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .signin-hero h2 {
+      margin-top: 8px;
+      font-size: 20px;
+      color: #1c1c1c;
+      font-weight: 600;
+    }
+
+    .signin-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 60px 0;
+    }
+
+    .signin-box {
+      background: #fff;
+      padding: 40px 50px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      width: 350px;
+    }
+
+    .signin-box h3 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #1c1c1c;
+      font-weight: 600;
+    }
+
+    .signin-box input[type="email"],
+    .signin-box input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #eee;
+      border-radius: 5px;
+      font-size: 14px;
+      background-color: #f7f8f9;
+      outline: none;
+    }
+
+    .signin-box .password-field {
+      position: relative;
+    }
+
+    .signin-box .password-field i {
+      position: absolute;
+      right: 12px;
+      top: 12px;
+      color: #888;
+      cursor: pointer;
+    }
+
+    .signin-options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .signin-options a {
+      text-decoration: none;
+      color: #0ab5a5;
+    }
+
+    .signin-btn {
+      width: 100%;
+      background-color: #03b8a2;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .signin-btn:hover {
+      background-color: #029585;
+    }
+
+    .signup-text {
+      text-align: center;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #555;
+    }
+
+    .signup-text a {
+      color: #0ab5a5;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    @media (max-width: 900px) {
+      nav .top,
+      nav .middle,
+      .contact {
+        padding: 10px 30px;
+      }
+
+      .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 30px;
+        width: 95%;
+      }
+
+      .signin-hero {
+        padding: 30px;
+      }
+
+      .signin-box {
+        width: 90%;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="top">
+      <div class="shipping">
+        <i class="fa-solid fa-check"></i> Free shipping on all orders over $50
+      </div>
+      <div class="link">
+        <ul>
+          <li>Eng <i class="fa-solid fa-angle-down"></i></li>
+          <li>Faqs</li>
+          <li>
+            <ul style="gap: 2px; display: flex; align-items: center">
+              <li><img src="./alert-circle 1.svg" alt="" /></li>
+              <li>Need Help</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="middle">
+      <div class="logo">
+        <div class="logo_icon"><img src="../Logo Icon.png" alt="" /></div>
+        <div class="logo_text">Comforty</div>
+      </div>
+
+      <div class="search_bar">
+        <div class="search_here">Search here...</div>
+        <div><i class="fa-solid fa-magnifying-glass"></i></div>
+      </div>
+
+      <div class="End_List">
+        <ul>
+          <li class="cart">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+            <span>2</span>
+          </li>
+          <li><i class="fa-regular fa-heart"></i></li>
+          <li><i class="fa-regular fa-user"></i></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="contact">
+    <ul class="category">
+      <div class="all">
+        <img src="./hamberger.svg" alt="" />
+        <li>All Categories</li>
+      </div>
+      <li>Home</li>
+      <li>About</li>
+      <li>Shop</li>
+      <li>Blog</li>
+      <li>Product</li>
+      <li>Pages</li>
+    </ul>
+    <p>Contact: <span style="color: black">(808) 555-0111</span></p>
+  </div>
+
+  <!-- ======== SIGN IN HERO SECTION (Merged) ======== -->
+  <div class="signin-hero">
+    <div class="signin-breadcrumb">
+      <a href="#">Home</a> > <a href="#">Account</a> > <span>Sign In</span>
+    </div>
+    <h2>Sign In</h2>
+  </div>
+
+  <div class="signin-container">
+    <div class="signin-box">
+      <h3>Sign In</h3>
+      <form>
+        <input type="email" placeholder="Email" required />
+        <div class="password-field">
+          <input type="password" placeholder="Password" required />
+          <i class="far fa-eye"></i>
+        </div>
+        <div class="signin-options">
+          <label><input type="checkbox" /> Remember Me</label>
+          <a href="#">Forget Password</a>
+        </div>
+        <button class="signin-btn">Sign In →</button>
+        <div class="signup-text">
+          Don’t have an account? <a href="#">Sign Up</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <hr />
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <div class="footer-logo">
+          <img src="../Logo Icon.png" alt="" />
+          <h3>Comforty</h3>
+        </div>
+        <p>
+          Vivamus tristique odio sit amet velit semper, eu posuere turpis
+          interdum. Cras egestas purus.
+        </p>
+        <div class="footer-social">
+          <i class="fab fa-facebook-f"></i>
+          <i class="fab fa-twitter"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h4>Category</h4>
+        <ul>
+          <li><a href="#">Sofa</a></li>
+          <li><a href="#">Armchair</a></li>
+          <li><a href="#">Wing Chair</a></li>
+          <li><a href="#">Desk Chair</a></li>
+          <li><a href="#">Wooden Chair</a></li>
+          <li><a href="#">Park Bench</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="./Website_Replica.html">HOME</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section newsletter">
+        <h4>Newsletter</h4>
+        <div>
+          <input type="email" placeholder="Your email" />
+          <button>Subscribe</button>
+        </div>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam
+          tincidunt erat enim.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2021 – Blogy – Designed & Develop by <a href="#">Rashid</a></p>
+      <div class="payment-icons">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg"
+          alt="PayPal"
+        />
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/04/Mastercard-logo.png"
+          alt="Mastercard"
+        />
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg"
+          alt="Visa"
+        />
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
